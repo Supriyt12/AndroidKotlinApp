@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+    <TextView
+        android:id="@+id/tvCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/number"
+        android:textAlignment="center"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- Tombol tambah -->
+    <Button
+        android:id="@+id/btnAddNumber"
+        android:layout_width="162dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:onClick="addNumber"
+        android:text="@string/add_number" />
+
+    <!-- Tombol reset -->
+    <Button
+        android:id="@+id/btnResetNumber"
+        android:layout_width="162dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:onClick="resetNumber"
+        android:text="@string/reset_number" />
+
+
+    <!-- Tombol kurang -->
+    <Button
+        android:id="@+id/btnSubtractNumber"
+        android:layout_width="162dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:onClick="subtractNumber"
+        android:text="@string/subtract_number" />
+
+</LinearLayout>
